@@ -1,0 +1,1 @@
+public enum Category { FOOD, RENT, TRANSPORT, SALARY, UTILITIES, OTHER }
